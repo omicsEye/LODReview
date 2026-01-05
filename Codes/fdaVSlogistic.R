@@ -1,4 +1,4 @@
-library(fda)
+library(fda) #For functional data analysis
 library(MASS)
 library(kernlab)
 wd<-paste("~/Library/CloudStorage/Box-Box/GWU/Research/",
